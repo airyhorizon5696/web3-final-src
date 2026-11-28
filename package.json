@@ -15,6 +15,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "daisyui": "^5.8.3",
     "gsap": "^3.15.1",
+    "lucide-static": "^1.82.0",
     "tailwindcss": "^4.3.5"
   }
 }
