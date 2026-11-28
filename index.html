@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-theme="sunset" lang="en">
+<html data-theme="sunset" lang="fr">
 
 <head>
   <meta charset="UTF-8" />
@@ -40,8 +40,10 @@
           </ul>
         </div>
         <div class="navbar-end gap-3">
-          <button class="btn btn-soft">
-            <div id="btn-mute" class="icon-volume-x"></div>
+          <!-- audio de la musique de fond et son bouton -->
+          <audio loop id="musique" src="./src/assets/audio/ancien_king_musique_bg.mp3"></audio>
+          <button id="btn-lecture" class="btn btn-soft">
+            <div class="icon-volume-x"></div>
           </button>
           <label class="swap swap-rotate">
             <!-- this hidden checkbox controls the state -->
@@ -64,7 +66,11 @@
       </div>
     </header>
     <main></main>
-    <footer></footer>
+    <footer>
+      <p>Projet étudiant réalisé par Christophe Granger.
+        Techniques d'intégration multimédia, Collège Montmorency.
+        Non affilié aux titulaires des droits.</p>
+    </footer>
   </div>
   <script type="module" src="/src/main.js"></script>
 </body>
