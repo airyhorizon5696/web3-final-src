@@ -13,7 +13,7 @@
 
   <body data-barba="wrapper">
     <div id="app">
-      <header class="sticky z-1000 top-0 right-0 left-0">
+      <header class="sticky top-0">
         <div class="navbar bg-base-100 shadow-sm">
           <div class="navbar-start">
             <div class="dropdown">
@@ -125,20 +125,20 @@
         <div class="bande" id="piques-proche"></div>
       </div> -->
         <!-- hero -->
-        <div class="hero min-h-screen relative overflow-hidden">
+        <div class="hero min-h-screen">
           <img
             class="inset-0 h-full w-full object-cover"
             src="/src/assets/images/jPyx_1.png"
             alt=""
           />
-          <div class="absolute inset-0 bg-base-100/10"></div>
-          <div class="hero-content text-neutral-content text-center">
+
+          <div class="text-neutral-content text-center">
             <div class="max-w-md">
-              <h1 class="mb-5 text-5xl font-bold">Sous la mycèle</h1>
+              <h1 class="mb-5 text-6xl font-bold">Sous la Mycèle</h1>
               <p class="mb-5">
-                Sous la mycèle est un jeux platformer 2d en pixel art constitué
-                de 3 niveau où la difficulté augmente drastiquement à chaque
-                niveau.
+                Sous la mycèle est un jeu platformer 2d en pixel art constitué
+                de 3 niveaux où la difficulté augmente drastiquement à chaque
+                niveaux.
               </p>
               <a
                 href="https://airyhorizon5696.itch.io/sous-la-mycele"
@@ -149,6 +149,46 @@
             </div>
           </div>
         </div>
+        <!-- Section lancement -->
+        <section class="px-4 py-16">
+          <div class="mx-auto grid max-w-6xl gap-6 md:grid-cols-3">
+            <!-- information -->
+            <div class="card bg-primary text-primary-content">
+              <div class="card-body">
+                <h2 class="card-title">Information</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions mt-auto justify-end"></div>
+              </div>
+            </div>
+
+            <!-- plateformes -->
+            <div class="card bg-primary text-primary-content">
+              <div class="card-body">
+                <h2 class="card-title">Plateformes</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions mt-auto justify-end"></div>
+              </div>
+            </div>
+
+            <!-- widget -->
+            <div class="card bg-primary text-primary-content">
+              <div class="card-body">
+                <h2 class="card-title">Widget</h2>
+                <p>
+                  A card component has a figure, a body part, and inside body
+                  there are title and actions parts
+                </p>
+                <div class="card-actions mt-auto justify-end"></div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
       <footer
         class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
