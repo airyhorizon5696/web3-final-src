@@ -1,4 +1,7 @@
 import "./style.css";
+import "./barba.js";
+import "./gsap.js";
+
 const interrupteur = document.querySelector("#theme");
 const musique = document.querySelector("#musique");
 
