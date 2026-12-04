@@ -10,7 +10,7 @@
 
 <body>
   <div id="app">
-    <header>
+    <header class="relative sticky top-0 right-0 left-0">
       <div class="navbar bg-base-100 shadow-sm">
         <div class="navbar-start">
           <div class="dropdown">
@@ -68,16 +68,16 @@
       </div>
     </header>
     <main>
-      <div id="grotte">
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-        <div class="bande"></div>
-      </div>
+      <!-- <div id="grotte">
+        <div class="bande" id="bg"></div>
+        <div class="bande" id="piques-loin"></div>
+        <div class="bande" id="piques-milieu"></div>
+        <div class="bande" id="piques-proche"></div>
+      </div> -->
       <!-- hero -->
-      <div class="hero min-h-screen">
-        <img class="rounded-2xl" src="/src/assets/images/jPyx_1.png" alt="">
-        <div class="hero-overlay"></div>
+      <div class="hero min-h-screen relative overflow-hidden rounded-2xl">
+        <img class="inset-0 h-full w-full object-cover" src="/src/assets/images/jPyx_1.png" alt="">
+        <div class="absolute inset-0 bg-base-100/10"></div>
         <div class="hero-content text-neutral-content text-center">
           <div class="max-w-md">
             <h1 class="mb-5 text-5xl font-bold">Sous la mycèle</h1>

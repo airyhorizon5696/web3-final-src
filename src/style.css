@@ -3,3 +3,29 @@
 @plugin "daisyui" {
    themes: light --default, dark --prefersdark, wireframe;
 }
+
+/* #grotte {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+img,
+  .bande,
+  #titre {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 100%;
+    transform-origin: 50vw 50%; 
+  }
+   .bande {
+ width: 210%;
+    height: 1275px; 
+    background-size: auto 100%;
+    background-position: left bottom;
+  }
+
+  #bg { background-image: url(./assets/images/bg_mushroom000.png); }
+  #piques-loin { background-image: url(./assets/images/bg_mushroom001.png); }
+  #piques-milieu { background-image: url(./assets/images/bg_mushroom002.png); }
+  #piques-proches { background-image: url(./assets/images/bg_mushroom003.png); }
+} */
