@@ -6,23 +6,35 @@ import { gsapAnimations } from "./gsap.js";
 barba.init({
   transitions: [
     {
+      // 1. La page actuelle s'efface
       leave(data) {
-        return gsap.to(data.current.container, { opacity: 0, duration: 0.4 });
+        return gsap.to(data.current.container, {
+          opacity: 0,
+          y: -20,
+          duration: 0.4,
+        });
       },
 
+      // 2. La nouvelle page apparaît
       enter(data) {
-        data.current.container.remove(); // Retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
-        window.scrollTo(0, 0); // Retourne en haut de la page
-        return gsap.from(data.next.container, { opacity: 0, duration: 0.4 });
+        data.current.container.remove(); // retire l'ancienne page (sinon elle pousse la nouvelle vers le bas)
+        window.scrollTo(0, 0);
+        return gsap.from(data.next.container, {
+          opacity: 0,
+          y: 20,
+          duration: 0.4,
+        });
       },
 
-      after() {
-        ScrollTrigger.killAll();
-        // Recréer ici les animations de la nouvelle page. Exemple :
-        gsapAnimations();
+      // 3. Met à jour le lien actif de la navbar ;)
+      after(data) {
+        document.querySelectorAll("li a").forEach((lien) => {
+          lien.classList.toggle(
+            "tab-active",
+            lien.dataset.navlink === data.next.namespace,
+          );
+        });
       },
     },
   ],
 });
-
-gsapAnimations();

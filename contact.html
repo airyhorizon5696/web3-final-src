@@ -11,9 +11,9 @@
     <title>web3-final-src</title>
   </head>
 
-  <body>
+  <body data-barba="wrapper">
     <div id="app">
-      <header>
+      <header class="sticky z-1000 top-0 right-0 left-0">
         <div class="navbar bg-base-100 shadow-sm">
           <div class="navbar-start">
             <div class="dropdown">
@@ -38,11 +38,20 @@
                 tabindex="-1"
                 class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
               >
-                <li><a href="index.html">Acceuil</a></li>
                 <li>
-                  <a href="jeu.html">Jeu</a>
+                  <a
+                    href="index.html"
+                    data-navlink="accueil"
+                    class="tab tab-active"
+                    >Acceuil</a
+                  >
                 </li>
-                <li><a href="contact.html">Contact</a></li>
+                <li>
+                  <a href="jeu.html" data-navlink="jeu" class="tab">Jeu</a>
+                </li>
+                <li>
+                  <a href="contact.html" data-navlink="contact">Contact</a>
+                </li>
               </ul>
             </div>
             <a class="btn btn-ghost text-xl">
@@ -105,29 +114,7 @@
           </div>
         </div>
       </header>
-      <main>
-        <!-- hero -->
-        <div class="hero min-h-screen">
-          <img class="rounded-2xl" src="/src/assets/images/jPyx_1.png" alt="" />
-          <div class="hero-overlay"></div>
-          <div class="hero-content text-neutral-content text-center">
-            <div class="max-w-md">
-              <h1 class="mb-5 text-5xl font-bold">Sous la mycèle</h1>
-              <p class="mb-5">
-                Provident cupiditate voluptatem et in. Quaerat fugiat ut
-                assumenda excepturi exercitationem quasi. In deleniti eaque aut
-                repudiandae et a id nisi.
-              </p>
-              <a
-                href="https://airyhorizon5696.itch.io/sous-la-mycele"
-                class="btn btn-primary"
-                target="_blank"
-                >Jouer sur itch.io</a
-              >
-            </div>
-          </div>
-        </div>
-      </main>
+      <main data-barba="container" data-barba-namespace="accueil"></main>
       <footer
         class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4"
       >
