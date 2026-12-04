@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-theme="sunset" lang="fr">
+<html data-theme="coffee" lang="fr">
   <head>
     <meta charset="UTF-8" />
     <link
@@ -39,10 +39,7 @@
                 class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
               >
                 <li>
-                  <a
-                    href="index.html"
-                    data-navlink="accueil"
-                    class="tab tab-active"
+                  <a href="index.html" data-navlink="accueil" class="tab"
                     >Acceuil</a
                   >
                 </li>
@@ -50,7 +47,9 @@
                   <a href="jeu.html" data-navlink="jeu" class="tab">Jeu</a>
                 </li>
                 <li>
-                  <a href="contact.html" data-navlink="contact">Contact</a>
+                  <a href="contact.html" data-navlink="contact" class="tab"
+                    >Contact</a
+                  >
                 </li>
               </ul>
             </div>
@@ -65,7 +64,7 @@
           <div class="navbar-center hidden lg:flex">
             <ul class="menu menu-horizontal px-1">
               <li><a href="index.html">Acceuil</a></li>
-              <li><a href="jeu.html"> Jeu</a></li>
+              <li><a tab-active menu-active href="jeu.html"> Jeu</a></li>
               <li><a href="contact.html">Contact</a></li>
             </ul>
           </div>
@@ -84,7 +83,7 @@
               <input
                 id="theme"
                 type="checkbox"
-                value="dark"
+                value="light"
                 class="theme-controller"
                 interrupteur.checked="true"
               />
@@ -114,18 +113,29 @@
           </div>
         </div>
       </header>
+      <!-- fin nav bar -->
       <main data-barba="container" data-barba-namespace="accueil">
+        <!-- <div id="grotte">
+        <div class="bande" id="bg"></div>
+        <div class="bande" id="piques-loin"></div>
+        <div class="bande" id="piques-milieu"></div>
+        <div class="bande" id="piques-proche"></div>
+      </div> -->
         <!-- hero -->
-        <div class="hero min-h-screen">
-          <img class="rounded-2xl" src="/src/assets/images/jPyx_1.png" alt="" />
-          <div class="hero-overlay"></div>
+        <div class="hero min-h-screen relative overflow-hidden">
+          <img
+            class="inset-0 h-full w-full object-cover"
+            src="/src/assets/images/jPyx_1.png"
+            alt=""
+          />
+          <div class="absolute inset-0 bg-base-100/10"></div>
           <div class="hero-content text-neutral-content text-center">
             <div class="max-w-md">
               <h1 class="mb-5 text-5xl font-bold">Sous la mycèle</h1>
               <p class="mb-5">
-                Provident cupiditate voluptatem et in. Quaerat fugiat ut
-                assumenda excepturi exercitationem quasi. In deleniti eaque aut
-                repudiandae et a id nisi.
+                Sous la mycèle est un jeux platformer 2d en pixel art constitué
+                de 3 niveau où la difficulté augmente drastiquement à chaque
+                niveau.
               </p>
               <a
                 href="https://airyhorizon5696.itch.io/sous-la-mycele"
