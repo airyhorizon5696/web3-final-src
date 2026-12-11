@@ -25,19 +25,28 @@ export function gsapAnimations() {
         defaults: { ease: "power1.inOut" },
         scrollTrigger: {
           trigger: "#infoJeu",
-          start: "top 50%",
-          end: "bottom 50%",
-          toggleActions: "play none none none",
+          start: "top top",
+          end: "+=2000",
+
+          pin: true,
+          toggleActions: "play none none reverse",
           markers: true,
         },
       })
-      .from(".card-1", {
-        x: "-100vw",
-        opacity: 0,
-      })
-      .from(".card-2", { x: "100vw", opacity: 0 })
-      .from(".card-3", { x: "-100vw", opacity: 0 })
-      .from(".card-4", { x: "100vw", opacity: 0 });
+      .fromTo(
+        ".card-1",
+        {
+          x: "-100vw",
+          opacity: 0,
+        },
+        {
+          x: 0,
+          opacity: 1,
+        },
+      )
+      .fromTo(".card-2", { x: "100vw", opacity: 0 }, { x: 0, opacity: 1 })
+      .fromTo(".card-3", { x: "-100vw", opacity: 0 }, { x: 0, opacity: 1 })
+      .fromTo(".card-4", { x: "100vw", opacity: 0 }, { x: 0, opacity: 1 });
   }
   if (document.querySelector("#contact")) {
   }
