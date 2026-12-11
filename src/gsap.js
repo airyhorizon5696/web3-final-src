@@ -6,16 +6,15 @@ gsap.registerPlugin(ScrollTrigger);
 export function gsapAnimations() {
   // Code GSAP ici 🔥
 
-  gsap.to("#card", {
+  gsap.from(".card", {
     y: 50,
     opacity: 0,
-    duration: 1,
+    duration: 1.5,
     scrollTrigger: {
-      trigger: {
-        trigger: ".card",
-        start: "top 10%",
-        markers: true, // repères visuels (à retirer en production)
-      },
+      trigger: ".card",
+      start: "top 80%",
+      toggleActions: "play none none reverse",
+      markers: true, // repères visuels (à retirer en production)
     },
   });
 }
