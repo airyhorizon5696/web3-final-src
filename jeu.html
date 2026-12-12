@@ -25,7 +25,7 @@
                 <a href="index.html" data-navlink="accueil" class="tab">Acceuil</a>
               </li>
               <li>
-                <a href="jeu.html" data-navlink="jeu" class="tab">Jeu</a>
+                <a href="jeu.html" data-navlink="jeu" class="tab tab-active">Jeu</a>
               </li>
               <li>
                 <a href="contact.html" data-navlink="contact" class="tab">Contact</a>
@@ -39,7 +39,7 @@
         <div class="navbar-center hidden lg:flex">
           <ul class="menu menu-horizontal px-1">
             <li><a href="index.html">Acceuil</a></li>
-            <li><a tab-active menu-active href="jeu.html"> Jeu</a></li>
+            <li><a class="menu-active" href="jeu.html"> Jeu</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
@@ -75,7 +75,7 @@
             background-image: url(https://img.daisyui.com/images/stock/photo-1507358522600-9f71e620c44e.webp);
           ">
         <div class="hero-overlay"></div>
-        <div class="hero-content text-neutral-content text-center">
+        <div class="hero-content w-full max-w-6xl justify-start text-left text-neutral-content">
           <div class="max-w-md">
             <h1 class="mb-5 text-5xl font-bold">Hello there</h1>
             <p class="mb-5">
@@ -90,20 +90,19 @@
       <!--fin héros -->
 
       <!-- section infos -->
-      <section id="infoJeu" class="w-full mx-auto px-4 py-16 lg:w-6xl">
+      <section id="infoJeu" class="w-full mx-auto px-4 py-16 max-w-7xl">
         <!-- Carte 1 -->
-        <br /><br />
-        <section class="flex justify-start">
+
+        <section class="flex justify-start ">
           <div class="card-1 card card-border bg-base-300 w-md">
             <div class="card-body">
-              <h2 class="card-title">Card Title</h2>
+              <h2 class="card-title">concept et l'univers</h2>
               <p>
-                A card component has a figure, a body part, and inside body
-                there are title and actions parts
+                Sous la mycèle est un platformer 2D en pixel art et difficile.
+                Tu incarnes Miraka, une jeune guerrière armée d'une épée, qui descend au fond d'une grotte à la
+                recherche du son ami Nyx le champignon. L'ambiance est fantaisique et mystérieuse
               </p>
-              <div class="card-actions justify-end">
-                <button class="btn btn-primary">Buy Now</button>
-              </div>
+
             </div>
           </div>
         </section>
@@ -111,14 +110,18 @@
         <section class="flex justify-end">
           <div class="card-2 card card-border bg-base-300 w-md">
             <div class="card-body">
-              <h2 class="card-title">Card Title</h2>
+              <h2 class="card-title">Les contrôles
+              </h2>
               <p>
-                A card component has a figure, a body part, and inside body
-                there are title and actions parts
+              <ul>
+                <li><kbd class="kbd">A</kbd> / <kbd class="kbd">D</kbd> : se déplacer à gauche / à droite</li>
+                <li><kbd class="kbd">W</kbd> ou <kbd class="kbd">Espace</kbd> : sauter</li>
+                <li><kbd class="kbd">J</kbd> : attaquer</li>
+                <li><kbd class="kbd">Shift</kbd> : dash vers l'avant</li>
+                <li><kbd class="kbd">Échap</kbd> : menu pause</li>
+              </ul>
               </p>
-              <div class="card-actions justify-end">
-                <button class="btn btn-primary">Buy Now</button>
-              </div>
+
             </div>
           </div>
         </section>
@@ -127,13 +130,22 @@
           <div class="card-3 card card-border bg-base-300 w-md">
             <div class="card-body">
               <h2 class="card-title">Card Title</h2>
-              <p>
-                A card component has a figure, a body part, and inside body
-                there are title and actions parts
-              </p>
-              <div class="card-actions justify-end">
-                <button class="btn btn-primary">Buy Now</button>
-              </div>
+              <p>Chaque niveau te fait descendre un peu plus profondément :</p>
+              <ul class="list-disc list-inside">
+                <li>
+                  <strong>La forêt champignon</strong> : un décor vert et mauve où tu
+                  apprends les bases, avec un sanglier à affronter.
+                </li>
+                <li>
+                  <strong>La grotte</strong> : des teintes de brun et de gris, des
+                  stalactites et des pics à éviter.
+                </li>
+                <li>
+                  <strong>Le gouffre</strong> : un lieu presque entièrement noir, où
+                  ta torche est ta seule source de lumière.
+                </li>
+              </ul>
+
             </div>
           </div>
         </section>
@@ -147,9 +159,7 @@
                 A card component has a figure, a body part, and inside body
                 there are title and actions parts
               </p>
-              <div class="card-actions justify-end">
-                <button class="btn btn-primary">Buy Now</button>
-              </div>
+
             </div>
           </div>
         </section>
