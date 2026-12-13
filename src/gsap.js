@@ -5,7 +5,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function gsapAnimations() {
   // Code GSAP ici 🔥
-  if (document.querySelector("#acceuil")) {
+  if (document.querySelector("#accueil")) {
     gsap.from(".card", {
       y: 50,
       opacity: 0,
@@ -39,7 +39,7 @@ export function gsapAnimations() {
         ease: "power1.inOut",
         scrollTrigger: {
           trigger: ".card-1",
-          start: "top 80%",
+          start: "top 70%",
           toggleActions: "play none none reverse",
           markers: true,
         },
@@ -54,7 +54,7 @@ export function gsapAnimations() {
         ease: "power1.inOut",
         scrollTrigger: {
           trigger: ".card-2",
-          start: "top 80%",
+          start: "top 70%",
           toggleActions: "play none none reverse",
           markers: true,
         },
@@ -69,7 +69,7 @@ export function gsapAnimations() {
         ease: "power1.inOut",
         scrollTrigger: {
           trigger: ".card-3",
-          start: "top 80%",
+          start: "top 70%",
           toggleActions: "play none none reverse",
           markers: true,
         },
@@ -84,7 +84,7 @@ export function gsapAnimations() {
         ease: "power1.inOut",
         scrollTrigger: {
           trigger: ".card-4",
-          start: "top 80%",
+          start: "top 70%",
           toggleActions: "play none none reverse",
           markers: true,
         },
