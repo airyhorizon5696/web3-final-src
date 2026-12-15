@@ -9,7 +9,7 @@ export function gsapAnimations() {
     gsap.from(".card", {
       y: 50,
       opacity: 0,
-      duration: 1,
+
       scrollTrigger: {
         trigger: ".card",
         start: "top 80%",
