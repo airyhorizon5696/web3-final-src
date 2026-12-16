@@ -22,8 +22,9 @@ interrupteur.addEventListener("change", () => {
   }
 });
 
-document.querySelectorAll("a, button").forEach((element) => {
+document.querySelectorAll("a, svg, button").forEach((element) => {
   element.addEventListener("click", () => {
+    sonClic.currentTime = 0;
     sonClic.play();
   });
 });
