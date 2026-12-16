@@ -20,16 +20,11 @@
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" />
               </svg>
             </div>
+            <!-- lien mobile -->
             <ul tabindex="-1" class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-              <li>
-                <a href="index.html" data-navlink="accueil" class="tab">Acceuil</a>
-              </li>
-              <li>
-                <a href="jeu.html" data-navlink="jeu" class="tab ">Jeu</a>
-              </li>
-              <li>
-                <a href="contact.html" data-navlink="contact" class="tab">Contact</a>
-              </li>
+              <li><a href="index.html" data-navlink="accueil" class="tab">Accueil</a></li>
+              <li><a href="jeu.html" data-navlink="jeu" class="tab menu-active">Jeu</a></li>
+              <li><a href="contact.html" data-navlink="contact" class="tab">Contact</a></li>
             </ul>
           </div>
           <a class="btn btn-ghost text-xl">
@@ -37,10 +32,11 @@
           </a>
         </div>
         <div class="navbar-center hidden lg:flex">
+          <!-- lien desktop -->
           <ul class="menu menu-horizontal px-1">
-            <li><a href="index.html">Acceuil</a></li>
-            <li><a href="jeu.html"> Jeu</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="index.html" data-navlink="accueil" class="tab">Accueil</a></li>
+            <li><a href="jeu.html" data-navlink="jeu" class="tab menu-active">Jeu</a></li>
+            <li><a href="contact.html" data-navlink="contact" class="tab">Contact</a></li>
           </ul>
         </div>
         <div class="navbar-end gap-3">
@@ -73,8 +69,7 @@
     <main data-barba="container" data-barba-namespace="jeu">
       <!-- héros -->
       <div class="hero min-h-screen">
-        <video class="w-full object-cover h-full" src="./src/assets/videos/video_jeu.webm" autoplay muted loop
-          playsinline></video>
+        <img class="w-full object-cover h-full" src="./src/assets/images/niv_3.webp" alt="">
 
         <div class="hero-overlay"></div>
         <div class="hero-content text-neutral-content text-center">
@@ -203,7 +198,7 @@
     </main>
     <footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
       <aside>
-        <img class="h-12 w-auto" src="/src/assets/images/PLACE HOLDER LOGO IA.png" alt="" />
+        <img class="h-12 w-auto" loading="lazy" src="/src/assets/images/PLACE HOLDER LOGO IA.png" alt="" />
 
         <p class="max-w-md">
           Projet étudiant réalisé par Christophe Granger. Techniques

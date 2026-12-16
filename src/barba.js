@@ -23,7 +23,6 @@ barba.init({
         return gsap.from(data.next.container, {
           opacity: 0,
           y: 20,
-          duration: 0.4,
         });
       },
 
