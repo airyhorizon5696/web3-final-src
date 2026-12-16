@@ -27,3 +27,4 @@ jeu.html
                 </li>
               </ul>
 J'y est demande de me faire une révision complète de mon code pour voir si je manquais des éléments de la grille de corrections 
+- avec mes notes de cours et tout et projet final etc dit moi ce qui me manque, de ce que tu peux voir car je veux tout mes points https://tim-montmorency.com/compendium/582-311-web3/devoir/projet-final/index.html + mon code html de index.html et barba + gasap
