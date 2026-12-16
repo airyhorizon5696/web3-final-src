@@ -1,6 +1,7 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin";
+import { Timeline } from "lucide-static";
 
 gsap.registerPlugin(DrawSVGPlugin);
 gsap.registerPlugin(ScrollTrigger);
@@ -77,20 +78,35 @@ export function gsapAnimations() {
         },
       },
     );
-
-    gsap.from("#nyx", {
-      drawSVG: "0%",
-      duration: 1,
-      ease: "none",
-      scrollTrigger: {
-        trigger: "#nyx",
-        start: "top 80%",
-        end: "bottom 50%",
-        toggleActions: "play none none reverse",
-        // scrub: true,
-        markers: true,
-      },
-    });
+    timelineNyx = gsap
+      .timeline({
+        scrollTrigger: {
+          trigger: "#nyx",
+          start: "top 50%",
+          end: "bottom 50%",
+          toggleActions: "play none none reverse",
+        },
+      })
+      .from("#nyx", { drawSVG: 0, duration: 2 })
+      .to("#nyx", {
+        scale: 1.04,
+        yoyo: true,
+        repeat: 3,
+        transformOrigin: "50% 50%",
+      });
+    // gsap.from("#nyx", {
+    //   drawSVG: "0%",
+    //   duration: 1,
+    //   ease: "none",
+    //   scrollTrigger: {
+    //     trigger: "#nyx",
+    //     start: "top 80%",
+    //     end: "bottom 50%",
+    //     toggleActions: "play none none reverse",
+    //     // scrub: true,
+    //     markers: true,
+    //   },
+    // });
   }
   if (document.querySelector("#contact")) {
   }
