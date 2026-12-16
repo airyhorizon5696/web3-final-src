@@ -93,15 +93,15 @@ export function gsapAnimations() {
       },
     );
     gsap.from("#nyx", {
-      // début de la ligne a 0
       drawSVG: "0%",
-      duration: 1.5,
+      duration: 1,
       ease: "none",
-      // déclenche l'animation
       scrollTrigger: {
         trigger: "#nyx",
-        start: "top 70%",
+        start: "top 80%",
+        end: "bottom 50%",
         toggleActions: "play none none reverse",
+        // scrub: true,
         markers: true,
       },
     });
