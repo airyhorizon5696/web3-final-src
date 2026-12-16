@@ -1,7 +1,7 @@
 import "./style.css";
 import "./barba.js";
 import { gsapAnimations } from "./gsap.js";
-
+import "./contact.js";
 gsapAnimations();
 const interrupteur = document.querySelector("#theme");
 const musique = document.querySelector("#musique");

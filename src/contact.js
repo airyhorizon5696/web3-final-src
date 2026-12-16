@@ -7,7 +7,7 @@ if (formulaire) {
   emailjs.init({ publicKey: "PMqwCvPROjZzDDHdU" });
 
   const SERVICE_ID = "service_xeuzgna";
-  const TEMPLATE_ID = "template_7n9ridm";
+  const TEMPLATE_ID = "template_wriwxnn";
 
   const bouton = formulaire.querySelector("button[type='submit']");
   const retour = document.querySelector("#retour-envoi");
