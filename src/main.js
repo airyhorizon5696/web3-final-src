@@ -5,7 +5,7 @@ import { gsapAnimations } from "./gsap.js";
 gsapAnimations();
 const interrupteur = document.querySelector("#theme");
 const musique = document.querySelector("#musique");
-const sonClic = Audio("./src/asset/audio/arcade_button_press");
+const sonClic = document.querySelector("#sonClick");
 
 const btnLecture = document.querySelector("#btn-lecture");
 // Au chargement, on vérifie le contenu du localStorage
@@ -22,6 +22,11 @@ interrupteur.addEventListener("change", () => {
   }
 });
 
+document.querySelectorAll("a, button").forEach((element) => {
+  element.addEventListener("click", () => {
+    sonClic.play();
+  });
+});
 btnLecture.addEventListener("click", () => {
   if (musique.paused) {
     musique.play();
