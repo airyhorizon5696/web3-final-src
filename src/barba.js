@@ -8,6 +8,7 @@ barba.init({
     {
       // 1. La page actuelle s'efface
       leave(data) {
+        ScrollTrigger.getAll().forEach((t) => t.kill());
         return gsap.to(data.current.container, {
           opacity: 0,
           y: -20,
@@ -34,6 +35,13 @@ barba.init({
             lien.dataset.navlink === data.next.namespace,
           );
         });
+        // démarrer la vidéo
+        const video = data.next.container.querySelector("video");
+        if (video) video.play();
+
+        // relancer les animations
+        gsapAnimations();
+        ScrollTrigger.refresh();
       },
     },
   ],
