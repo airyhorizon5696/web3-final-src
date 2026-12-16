@@ -5,7 +5,7 @@ import "./contact.js";
 gsapAnimations();
 const interrupteur = document.querySelector("#theme");
 const musique = document.querySelector("#musique");
-const sonClic = document.querySelector("#sonClick");
+const sonClic = document.querySelector("#sonClic");
 
 const btnLecture = document.querySelector("#btn-lecture");
 // Au chargement, on vérifie le contenu du localStorage
@@ -22,7 +22,7 @@ interrupteur.addEventListener("change", () => {
   }
 });
 
-document.querySelectorAll("a, svg, button").forEach((element) => {
+document.querySelectorAll("a, button").forEach((element) => {
   element.addEventListener("click", () => {
     sonClic.currentTime = 0;
     sonClic.play();
