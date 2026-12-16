@@ -91,7 +91,7 @@ export function gsapAnimations() {
       .to("#nyx", {
         scale: 1.04,
         yoyo: true,
-        repeat: 3,
+        repeat: -1,
         transformOrigin: "50% 50%",
       });
     // gsap.from("#nyx", {
