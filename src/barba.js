@@ -8,6 +8,11 @@ barba.init({
     {
       // 1. La page actuelle s'efface
       leave(data) {
+        document
+          .querySelectorAll(".menu a")
+          .forEach((a) =>
+            a.classList.toggle("menu-active", a.href === data.next.url.href),
+          );
         ScrollTrigger.getAll().forEach((t) => t.kill());
         return gsap.to(data.current.container, {
           opacity: 0,
@@ -28,12 +33,6 @@ barba.init({
 
       // 3. Met à jour le lien actif de la navbar ;)
       after(data) {
-        document.querySelectorAll("li a").forEach((lien) => {
-          lien.classList.toggle(
-            "tab-active",
-            lien.dataset.navlink === data.next.namespace,
-          );
-        });
         // pour lancer la video directement sans que ça bug et relancer animation
         const video = data.next.container.querySelector("video");
         if (video) video.play();
