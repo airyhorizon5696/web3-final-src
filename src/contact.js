@@ -4,10 +4,10 @@ const formulaire = document.querySelector("#formulaire-contact");
 
 if (formulaire) {
   // Initialisation
-  emailjs.init({ publicKey: "VOTRE_PUBLIC_KEY" });
+  emailjs.init({ publicKey: "PMqwCvPROjZzDDHdU" });
 
-  const SERVICE_ID = "service_xxx";
-  const TEMPLATE_ID = "template_xxx";
+  const SERVICE_ID = "service_xeuzgna";
+  const TEMPLATE_ID = "template_7n9ridm";
 
   const bouton = formulaire.querySelector("button[type='submit']");
   const retour = document.querySelector("#retour-envoi");

@@ -95,13 +95,13 @@ export function gsapAnimations() {
     gsap.from("#nyx", {
       // début de la ligne a 0
       drawSVG: "0%",
-      duration: 2.5,
+      duration: 1.5,
       ease: "none",
       // déclenche l'animation
       scrollTrigger: {
         trigger: "#nyx",
-        start: "top 85%",
-        once: true,
+        start: "top 70%",
+        toggleActions: "play none none reverse",
         markers: true,
       },
     });
