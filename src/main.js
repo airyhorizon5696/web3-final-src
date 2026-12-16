@@ -5,6 +5,7 @@ import { gsapAnimations } from "./gsap.js";
 gsapAnimations();
 const interrupteur = document.querySelector("#theme");
 const musique = document.querySelector("#musique");
+const sonClic = Audio("./src/asset/audio/arcade_button_press");
 
 const btnLecture = document.querySelector("#btn-lecture");
 // Au chargement, on vérifie le contenu du localStorage

@@ -35,13 +35,11 @@ barba.init({
             lien.dataset.navlink === data.next.namespace,
           );
         });
-        // démarrer la vidéo
+        // pour lancer la video directement sans que ça bug et relancer animation
         const video = data.next.container.querySelector("video");
         if (video) video.play();
 
-        // relancer les animations
         gsapAnimations();
-        ScrollTrigger.refresh();
       },
     },
   ],
