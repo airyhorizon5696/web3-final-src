@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 30 33"
+     width="150"
+     height="165"
+     shape-rendering="crispEdges">
+
+  <path fill="currentColor" d="
+    M11 0h8v1h-8z
+    M9 1h2v1H9z M19 1h2v1h-2z
+    M6 2h3v1H6z M21 2h3v1h-3z
+    M5 3h1v1H5z M24 3h1v1h-1z
+    M4 4h1v1H4z M25 4h1v1h-1z
+    M3 5h1v1H3z M26 5h1v1h-1z
+    M2 6h1v2H2z M27 6h1v2h-1z
+    M1 8h1v2H1z M28 8h1v2h-1z
+    M0 10h1v5H0z M29 10h1v5h-1z
+    M1 15h9v1H1z M20 15h9v1h-9z
+    M9 16h9v1H9z
+    M9 17h1v4H9z
+    M11 17h2v2h-2z
+    M15 17h2v2h-2z
+    M20 16h1v8h-1z
+    M6 20h3v1H6z
+    M5 21h1v3H5z
+    M8 21h1v6H8z
+    M6 24h2v1H6z
+    M16 20h3v1h-3z
+    M15 21h1v3h-1z
+    M19 21h1v3h-1z
+    M16 24h3v1h-3z
+    M21 24h1v3h-1z
+    M9 27h1v1H9z
+    M20 27h1v2h-1z
+    M10 28h1v4h-1z
+    M19 28h1v1h-1z
+    M20 29h1v3h-1z
+    M13 29h3v1h-3z
+    M14 30h1v2h-1z
+    M16 30h1v2h-1z
+    M10 32h11v1H10z
+  "/>
+
+</svg>

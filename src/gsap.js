@@ -1,6 +1,8 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { DrawSVGPlugin } from "gsap/DrawSVGPlugin";
 
+gsap.registerPlugin(DrawSVGPlugin);
 gsap.registerPlugin(ScrollTrigger);
 
 export function gsapAnimations() {
@@ -19,7 +21,7 @@ export function gsapAnimations() {
     });
   }
 
-  if (document.querySelector("#jeu")) {
+  if (document.querySelector("#infoJeu")) {
     // gsap
     //   .timeline({
     //     defaults: { ease: "power1.inOut" },
@@ -90,6 +92,19 @@ export function gsapAnimations() {
         },
       },
     );
+    gsap.from("#nyx", {
+      // début de la ligne a 0
+      drawSVG: "0%",
+      duration: 2.5,
+      ease: "none",
+      // déclenche l'animation
+      scrollTrigger: {
+        trigger: "#nyx",
+        start: "top 85%",
+        once: true,
+        markers: true,
+      },
+    });
   }
   if (document.querySelector("#contact")) {
   }
