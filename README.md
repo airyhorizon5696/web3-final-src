@@ -26,3 +26,4 @@ jeu.html
                   <strong>Le gouffre</strong> : ...
                 </li>
               </ul>
+J'y est demande de me faire une révision complète de mon code pour voir si je manquais des éléments de la grille de corrections 
