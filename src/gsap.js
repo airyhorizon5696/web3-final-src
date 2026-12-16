@@ -77,21 +77,7 @@ export function gsapAnimations() {
         },
       },
     );
-    gsap.fromTo(
-      ".card-4",
-      { x: "100vw", opacity: 0 },
-      {
-        x: 0,
-        opacity: 1,
-        ease: "power1.inOut",
-        scrollTrigger: {
-          trigger: ".card-4",
-          start: "top 70%",
-          toggleActions: "play none none reverse",
-          markers: true,
-        },
-      },
-    );
+
     gsap.from("#nyx", {
       drawSVG: "0%",
       duration: 1,
