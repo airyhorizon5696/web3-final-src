@@ -1,14 +1,20 @@
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { DrawSVGPlugin } from "gsap/DrawSVGPlugin";
-import { Timeline } from "lucide-static";
+import { TextPlugin } from "gsap/TextPlugin";
 
 gsap.registerPlugin(DrawSVGPlugin);
 gsap.registerPlugin(ScrollTrigger);
-
+gsap.registerPlugin(TextPlugin);
 export function gsapAnimations() {
   // Code GSAP ici 🔥
   if (document.querySelector("#accueil")) {
+    gsap.to("#infoTitle", {
+      duration: 2,
+      text: "Sous la mycèle est un jeu platformer 2d en pixel art constitué de 3 niveaux où la difficulté augmente drastiquement à chaque niveaux.",
+      ease: "none",
+    });
+
     gsap.from(".card", {
       y: 50,
       opacity: 0,
@@ -23,16 +29,11 @@ export function gsapAnimations() {
   }
 
   if (document.querySelector("#infoJeu")) {
-    // gsap
-    //   .timeline({
-    //     defaults: { ease: "power1.inOut" },
-    //     scrollTrigger: {
-    //       trigger: "#infoJeu",
-    //       start: "top top",
-    //       toggleActions: "play none none reverse",
-    //       markers: true,
-    //     },
-    //   })
+    gsap.to("#infoTitle", {
+      duration: 2,
+      text: "Les contrôles, les touches, l'univers et comment les niveaux se déroulent.",
+      ease: "none",
+    });
     gsap.fromTo(
       ".card-1",
       { x: "-100vw", opacity: 0 },
@@ -78,7 +79,7 @@ export function gsapAnimations() {
         },
       },
     );
-    timelineNyx = gsap
+    const timelineNyx = gsap
       .timeline({
         scrollTrigger: {
           trigger: "#nyx",
@@ -89,9 +90,9 @@ export function gsapAnimations() {
       })
       .from("#nyx", { drawSVG: 0, duration: 2 })
       .to("#nyx", {
-        scale: 1.04,
+        scale: 1.05,
         yoyo: true,
-        repeat: -1,
+        repeat: 5,
         transformOrigin: "50% 50%",
       });
     // gsap.from("#nyx", {
