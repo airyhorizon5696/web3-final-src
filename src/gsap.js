@@ -23,7 +23,7 @@ export function gsapAnimations() {
         trigger: ".card",
         start: "top 80%",
         toggleActions: "play none none reverse",
-        markers: true, // repères visuels (à retirer en production)
+        // markers: true, // repères visuels (à retirer en production)
       },
     });
   }
@@ -45,7 +45,7 @@ export function gsapAnimations() {
           trigger: ".card-1",
           start: "top 70%",
           toggleActions: "play none none reverse",
-          markers: true,
+          // markers: true,
         },
       },
     );
@@ -60,7 +60,7 @@ export function gsapAnimations() {
           trigger: ".card-2",
           start: "top 70%",
           toggleActions: "play none none reverse",
-          markers: true,
+          // markers: true,
         },
       },
     );
@@ -75,7 +75,7 @@ export function gsapAnimations() {
           trigger: ".card-3",
           start: "top 70%",
           toggleActions: "play none none reverse",
-          markers: true,
+          // markers: true,
         },
       },
     );
@@ -105,7 +105,7 @@ export function gsapAnimations() {
     //     end: "bottom 50%",
     //     toggleActions: "play none none reverse",
     //     // scrub: true,
-    //     markers: true,
+        markers: true,
     //   },
     // });
   }
