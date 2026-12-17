@@ -28,10 +28,10 @@ jeu.html
               </ul>
 J'y est demande de me faire une révision complète de mon code pour voir si je manquais des éléments de la grille de corrections 
 - avec mes notes de cours et tout et projet final etc dit moi ce qui me manque, de ce que tu peux voir car je veux tout mes points https://tim-montmorency.com/compendium/582-311-web3/devoir/projet-final/index.html + mon code html de index.html et barba + gasap
-<video class="w-full object-cover h-full" src="./src/assets/videos/video_jeu.webm" autoplay muted loop
-          playsinline></video>
-pk je peux jouer la video en incrustation
 
+<video class="w-full object-cover h-full" src="./src/assets/videos/video_jeu.webm" autoplay muted loop
+playsinline></video>
+pk je peux jouer la video en incrustation
 Claude ma expliquer que certain navigateur ajoute automatiquement un bouton: « Image dans l'image » (ou un clic droit → « Image dans l'image ») sur n'importe quel <video>, même sans contrôles visibles.
 Certaines extensions (ou le geste automatique de Chrome quand tu changes d'onglet) peuvent aussi activer le PiP.
 Comment le désactiver
