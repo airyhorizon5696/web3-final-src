@@ -95,19 +95,6 @@ export function gsapAnimations() {
         repeat: 5,
         transformOrigin: "50% 50%",
       });
-    // gsap.from("#nyx", {
-    //   drawSVG: "0%",
-    //   duration: 1,
-    //   ease: "none",
-    //   scrollTrigger: {
-    //     trigger: "#nyx",
-    //     start: "top 80%",
-    //     end: "bottom 50%",
-    //     toggleActions: "play none none reverse",
-    //     // scrub: true,
-        markers: true,
-    //   },
-    // });
   }
   if (document.querySelector("#contact")) {
   }
