@@ -10,7 +10,7 @@ const sonClic = document.querySelector("#sonClic");
 const btnLecture = document.querySelector("#btn-lecture");
 // Au chargement, on vérifie le contenu du localStorage
 // et on coche le theme controller selon la condition
-if (localStorage.getItem("theme") === "light") {
+if (localStorage.getItem("theme") === "dark") {
   interrupteur.checked = true;
 }
 // Au changement, on sauvegarde

@@ -2,7 +2,7 @@
 @import "lucide-static/font/lucide.css";
 @import "@fontsource-variable/nunito-sans";
 @plugin "daisyui" {
-  themes: light, coffee;
+  themes: light --default, coffee --prefersdark;
 }
 body {
   font-family: "Nunito Sans Variable", sans-serif;
