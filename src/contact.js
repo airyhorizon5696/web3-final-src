@@ -1,5 +1,5 @@
 import emailjs from "@emailjs/browser";
-
+import gsap from "gsap";
 const formulaire = document.querySelector("#formulaire-contact");
 
 if (formulaire) {

@@ -4,6 +4,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { gsapAnimations } from "./gsap.js";
 
 barba.init({
+  preventRunning: true,
   transitions: [
     {
       // 1. La page actuelle s'efface
