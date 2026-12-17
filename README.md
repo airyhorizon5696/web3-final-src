@@ -9,7 +9,6 @@ https://airyhorizon5696.github.io/Sous-la-mycele/
 
 ## l'IA
 
-Conformément aux consignes du cours, voici la liste de mes utilisations de l'IA dans ce projet.
 
 ### `jeu.html`
 
