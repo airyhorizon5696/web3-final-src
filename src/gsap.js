@@ -110,10 +110,5 @@ export function gsapAnimations() {
     // });
   }
   if (document.querySelector("#contact")) {
-    // gsap.to("#infoTitle", {
-    //   duration: 2,
-    //   text: "Envoyez-moi un message a mon adresse perso si vous avez des questions!!",
-    //   ease: "none",
-    // });
   }
 }
